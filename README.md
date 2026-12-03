@@ -8,6 +8,8 @@ it rises. Right-click the face to select **Bull** mode or exit. Hover over
 the face to see the BTC/USD price, percentage change, and selected mode.
 The mode resets to Bear when the app restarts.
 
+<img src="Example.jpg" alt="BtcSmiley in the Windows system tray" width="425">
+
 ## Price signal
 
 BtcSmiley compares the latest Coinbase Exchange BTC/USD trade price with
